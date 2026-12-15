@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   archive:
+    if: github.repository == 'flathub/flathub'
     name: Archive EOL repositories
     runs-on: ubuntu-latest
     timeout-minutes: 120

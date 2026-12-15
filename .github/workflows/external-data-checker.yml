@@ -19,6 +19,7 @@ permissions:
 
 jobs:
   flathub-data-checker-global:
+    if: github.repository == 'flathub/flathub'
     runs-on: ubuntu-latest
     timeout-minutes: 230
     steps:
